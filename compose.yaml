@@ -1,0 +1,10 @@
+services:
+    shiny-tracker:
+        container_name: "shiny-tracker"
+        build: .
+        ports:
+            - "8501:8501"
+        volumes:
+            - ./hunts.csv:/app/hunts.csv
+            - ./phased.csv:/app/phased.csv
+        restart: unless-stopped

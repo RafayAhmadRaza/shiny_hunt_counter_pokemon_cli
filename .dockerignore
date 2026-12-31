@@ -1,0 +1,15 @@
+.venv/
+__pycache__
+.opencode
+.pytest_cache
+backups
+tests
+README.md
+SHINY_MECHNICS.md
+
+
+
+.git/
+.env
+.env.*
+*.pyc
